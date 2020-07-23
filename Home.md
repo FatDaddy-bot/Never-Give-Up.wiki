@@ -1,0 +1,2 @@
+Welcome to the Never-Give-Up wiki!
+This app. is life changing. It loves you, it protects you. It makes you a better person, Dear father in heaven. Please let this app. Launch, and take care of everyone and Bless them. Bless this app. make it a money generating life change for us all. In the name of Jesus we pray. AMEN.
